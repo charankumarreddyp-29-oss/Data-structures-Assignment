@@ -1,7 +1,8 @@
 # Data Structure Assignment
 
-Name: YOUR NAME  
-Roll Number: YOUR ROLL NUMBER  
+Name:P.CHARANKUMAR REDDY
+Roll Number:64
+APPILICATION NO.:0947
 Course: Introduction to Data Structure  
 
 ## Description
